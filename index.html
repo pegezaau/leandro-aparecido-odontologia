@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Leandro Aparecido de Oliveira | Implantodontia em Colíder/MT</title>
+<meta name="description" content="Dr. Leandro Aparecido de Oliveira, cirurgião-dentista em Colíder/MT. Implantodontia, prótese, canal, extração, ortodontia e harmonização. CRO-MT 9050. Consultório próprio.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --teal:#0B2F36; --teal-deep:#061F23; --teal-soft:#14505A; --teal-mid:#1B6B74;
+  --brass:#C08A4B; --brass-light:#D9B98A; --brass-pale:#F3E6CF;
+  --ivory:#FAF7F1; --cream:#F1EAE0; --ink:#1E2422; --muted:#5E6B66;
+  --line:rgba(11,47,54,.14); --white:#FFFFFF;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',system-ui,sans-serif;color:var(--ink);background:var(--ivory);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3,.serif{font-family:'Fraunces',Georgia,serif;font-weight:600;line-height:1.12}
+.eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--brass)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--brass);color:#fff;font-weight:800;font-size:1rem;padding:15px 26px;border-radius:999px;border:0;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease;box-shadow:0 10px 24px rgba(192,138,75,.35)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(192,138,75,.45)}
+.btn svg{flex:none}
+.btn.ghost{background:transparent;color:var(--ivory);border:1.5px solid rgba(250,247,241,.5);box-shadow:none}
+.btn.ghost:hover{border-color:var(--brass-light);color:var(--brass-light)}
+.micro{font-size:.85rem;color:rgba(250,247,241,.72);margin-top:12px}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(6,31,35,.95);backdrop-filter:blur(8px);border-bottom:1px solid rgba(192,138,75,.3)}
+.header-in{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;max-width:1120px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:12px;color:var(--ivory)}
+.brand-mark{width:44px;height:44px;border:1.5px solid var(--brass);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;font-weight:700;font-size:1.05rem;color:var(--brass-light);letter-spacing:.02em}
+.brand-name{font-family:'Fraunces',serif;font-size:1.08rem;font-weight:600;line-height:1.15}
+.brand-sub{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(250,247,241,.65)}
+.nav{display:flex;align-items:center;gap:26px}
+.nav a{color:rgba(250,247,241,.85);font-size:.92rem;font-weight:600}
+.nav a:hover{color:var(--brass-light)}
+.nav .btn{padding:10px 20px;font-size:.9rem}
+@media(max-width:860px){.nav a{display:none}.nav .btn{display:inline-flex}.brand-sub{display:none}.brand-name{font-size:.98rem}.header-in{padding:12px 16px}}
+/* hero */
+.hero{background:linear-gradient(160deg,var(--teal-deep) 0%,var(--teal) 55%,var(--teal-soft) 100%);color:var(--ivory);padding:84px 0 96px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-140px;top:-140px;width:420px;height:420px;border:1px solid rgba(192,138,75,.25);border-radius:50%}
+.hero::before{content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border:1px solid rgba(192,138,75,.18);border-radius:50%}
+.hero-grid{display:block;max-width:720px;position:relative;z-index:1}
+.hero h1{font-size:clamp(2.3rem,4.6vw,3.6rem);margin:18px 0 20px}
+.hero h1 em{font-style:italic;color:var(--brass-light);font-weight:600}
+.hero .lead-strong{font-size:1.22rem;font-weight:800;color:var(--ivory);margin-bottom:12px}
+.hero .lead{font-size:1.05rem;color:rgba(250,247,241,.82);max-width:560px;margin-bottom:28px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.pills{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.pill{border:1px solid rgba(192,138,75,.5);border-radius:999px;padding:8px 15px;font-size:.83rem;font-weight:700;color:var(--brass-pale);background:rgba(192,138,75,.1)}
+/* sections */
+section{padding:84px 0}
+.sec-head{max-width:680px;margin-bottom:48px}
+.sec-head h2{font-size:clamp(1.8rem,3.4vw,2.5rem);margin:14px 0 14px;color:var(--teal)}
+.sec-head p{color:var(--muted);font-size:1.05rem}
+/* dor */
+.dor{background:var(--white)}
+.dor-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.dor-card{border:1px solid var(--line);border-radius:18px;padding:30px 26px;background:var(--ivory)}
+.dor-card .n{font-family:'Fraunces',serif;font-size:2rem;color:var(--brass);font-weight:700;line-height:1}
+.dor-card h3{font-size:1.3rem;margin:16px 0 10px;color:var(--teal)}
+.dor-card p{color:var(--muted);font-size:.98rem}
+@media(max-width:860px){.dor-grid{grid-template-columns:1fr}}
+/* areas */
+.areas{background:var(--cream)}
+.area-row{display:grid;grid-template-columns:110px 1fr 1.1fr;gap:28px;align-items:start;padding:36px 0;border-top:1px solid var(--line)}
+.area-row:last-child{border-bottom:1px solid var(--line)}
+.area-num{font-family:'Fraunces',serif;font-size:2.6rem;font-weight:600;color:var(--brass);line-height:1}
+.area-row h3{font-size:1.55rem;color:var(--teal);margin-bottom:8px}
+.area-row .area-desc{color:var(--muted);font-size:1rem;max-width:420px}
+.area-list{list-style:none}
+.area-list li{padding:9px 0 9px 28px;position:relative;font-weight:600;color:var(--ink);border-bottom:1px dashed rgba(11,47,54,.12)}
+.area-list li:last-child{border-bottom:0}
+.area-list li::before{content:"";position:absolute;left:0;top:17px;width:12px;height:2px;background:var(--brass)}
+.area-tag{display:inline-block;margin-top:10px;background:var(--teal);color:var(--brass-light);font-size:.75rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+@media(max-width:860px){.area-row{grid-template-columns:1fr;gap:10px;padding:28px 0}.area-num{font-size:2rem}}
+/* sobre */
+.sobre{background:var(--white)}
+.sobre-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:center}
+.sobre-photo{position:relative}
+.sobre-photo .arch{border-radius:220px 220px 18px 18px;overflow:hidden;border:1.5px solid rgba(192,138,75,.5);box-shadow:0 24px 48px rgba(11,47,54,.18)}
+.sobre-photo img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.float-card{position:absolute;right:-18px;bottom:30px;background:var(--teal);color:var(--ivory);border-radius:14px;padding:16px 20px;box-shadow:0 18px 40px rgba(6,31,35,.35)}
+.float-card .k{font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--brass-light)}
+.float-card .v{font-family:'Fraunces',serif;font-size:1.3rem;font-weight:700}
+.sobre h2{font-size:clamp(1.8rem,3.4vw,2.5rem);color:var(--teal);margin:14px 0 16px}
+.sobre p{color:var(--muted);margin-bottom:14px;font-size:1.03rem}
+.sobre p strong{color:var(--ink)}
+.cred{list-style:none;margin:22px 0 8px}
+.cred li{padding:12px 0 12px 34px;position:relative;font-weight:600;border-bottom:1px solid var(--line)}
+.cred li:last-child{border-bottom:0}
+.cred li::before{content:"";position:absolute;left:2px;top:20px;width:16px;height:16px;border-radius:50%;border:2px solid var(--brass);background:var(--brass-pale)}
+.motto{margin-top:22px;font-family:'Fraunces',serif;font-size:1.25rem;font-style:italic;color:var(--teal)}
+.motto span{color:var(--brass)}
+@media(max-width:860px){.sobre-grid{grid-template-columns:1fr;gap:40px}.float-card{right:8px}}
+/* diferenciais */
+.dif{background:var(--teal);color:var(--ivory)}
+.dif .sec-head h2{color:var(--ivory)}
+.dif .sec-head p{color:rgba(250,247,241,.75)}
+.dif-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.dif-card{border:1px solid rgba(192,138,75,.35);border-radius:18px;padding:28px 24px;background:rgba(250,247,241,.04)}
+.dif-card .ic{width:48px;height:48px;border-radius:12px;background:rgba(192,138,75,.16);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.dif-card h3{font-size:1.2rem;margin-bottom:8px;color:var(--brass-light)}
+.dif-card p{font-size:.95rem;color:rgba(250,247,241,.8)}
+@media(max-width:860px){.dif-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.dif-grid{grid-template-columns:1fr}}
+/* como funciona */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:step}
+.step{border-top:3px solid var(--brass);padding-top:22px}
+.step .n{font-family:'Fraunces',serif;font-size:2.2rem;font-weight:700;color:var(--brass)}
+.step h3{font-size:1.15rem;color:var(--teal);margin:10px 0 8px}
+.step p{color:var(--muted);font-size:.96rem}
+@media(max-width:860px){.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}}
+/* contato */
+.contato{background:var(--cream)}
+.contato-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.contato h2{font-size:clamp(1.8rem,3.4vw,2.5rem);color:var(--teal);margin:14px 0 14px}
+.contato p{color:var(--muted);margin-bottom:18px}
+.info-list{list-style:none;margin-top:8px}
+.info-list li{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-bottom:1px solid var(--line)}
+.info-list li:last-child{border-bottom:0}
+.info-list .ic{width:42px;height:42px;flex:none;border-radius:10px;background:var(--teal);display:flex;align-items:center;justify-content:center}
+.info-list .k{font-size:.75rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.info-list .v{font-weight:700;color:var(--teal);font-size:1.02rem}
+.info-list .v a{color:var(--teal);border-bottom:1px solid var(--brass)}
+.form-card{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:32px 28px;box-shadow:0 20px 44px rgba(11,47,54,.1)}
+.form-card h3{font-size:1.35rem;color:var(--teal);margin-bottom:6px}
+.form-card p{font-size:.95rem;color:var(--muted);margin-bottom:20px}
+label{display:block;font-size:.85rem;font-weight:700;color:var(--teal);margin:14px 0 6px}
+input,select,textarea{width:100%;font-family:inherit;font-size:1rem;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--ivory);color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--brass);border-color:var(--brass)}
+textarea{min-height:110px;resize:vertical}
+.form-card .btn{width:100%;justify-content:center;margin-top:20px}
+.form-note{font-size:.83rem;color:var(--muted);text-align:center;margin-top:12px}
+@media(max-width:860px){.contato-grid{grid-template-columns:1fr;gap:40px}}
+/* cta final */
+.cta-final{background:linear-gradient(150deg,var(--teal-deep),var(--teal));color:var(--ivory);text-align:center;padding:88px 0}
+.cta-final h2{font-size:clamp(1.9rem,3.6vw,2.7rem);max-width:720px;margin:16px auto 14px}
+.cta-final h2 em{font-style:italic;color:var(--brass-light)}
+.cta-final p{color:rgba(250,247,241,.8);max-width:560px;margin:0 auto 28px}
+.cta-final .micro{margin-left:auto;margin-right:auto}
+/* footer */
+footer{background:var(--teal-deep);color:rgba(250,247,241,.7);padding:40px 0 28px;font-size:.9rem}
+.foot-in{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap;align-items:flex-start}
+.foot-in .brand-name{color:var(--ivory)}
+.foot-in p{max-width:420px;margin-top:10px}
+.foot-links a{display:block;color:rgba(250,247,241,.75);padding:3px 0}
+.foot-links a:hover{color:var(--brass-light)}
+.foot-base{border-top:1px solid rgba(250,247,241,.12);margin-top:28px;padding-top:18px;font-size:.82rem;color:rgba(250,247,241,.5);text-align:center}
+/* wa float */
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 28px rgba(0,0,0,.3);transition:transform .2s ease}
+.wa-float:hover{transform:scale(1.07)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-in">
+    <a class="brand" href="#topo">
+      <span class="brand-mark">LO</span>
+      <span>
+        <span class="brand-name">Dr. Leandro Aparecido de Oliveira</span><br>
+        <span class="brand-sub">Implantodontia · Colíder/MT</span>
+      </span>
+    </a>
+    <nav class="nav">
+      <a href="#areas">Áreas</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#contato">Contato</a>
+      <a class="btn" href="https://wa.me/5566997243876?text=Ol%C3%A1%2C%20Dr.%20Leandro!%20Vim%20pelo%20site%20e%20gostaria%20de%20conversar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener">WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="topo">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Odontologia Especializada · Colíder/MT</span>
+      <h1>O implante certo devolve o seu sorriso e a sua <em>confiança.</em></h1>
+      <p class="lead-strong">Implantodontia, prótese e reabilitação oral no consultório próprio do Dr. Leandro, em Colíder/MT.</p>
+      <p class="lead">Dr. Leandro Aparecido de Oliveira, cirurgião-dentista, CRO-MT 9050, especialista em Implantodontia. Consultório próprio inaugurado em 2026, com atendimento de segunda a sexta, das 08h às 19h.</p>
+      <div class="hero-cta">
+        <a class="btn" href="https://wa.me/5566997243876?text=Ol%C3%A1%2C%20Dr.%20Leandro!%20Vim%20pelo%20site%20e%20gostaria%20de%20conversar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.03a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.12.82.83-3.04-.2-.31a8.08 8.08 0 0 1-1.24-4.28c0-4.47 3.64-8.11 8.12-8.11 2.17 0 4.2.85 5.74 2.38a8.06 8.06 0 0 1 2.38 5.74c0 4.47-3.64 8.11-8.08 8.11Zm4.45-6.07c-.24-.12-1.44-.71-1.66-.79-.22-.08-.39-.12-.55.12-.16.25-.63.79-.77.96-.14.16-.29.18-.53.06-.25-.12-1.03-.38-1.96-1.21-.72-.65-1.21-1.44-1.36-1.68-.14-.25-.01-.38.11-.51.11-.11.24-.29.37-.43.12-.14.16-.25.24-.41.08-.17.04-.31-.02-.43-.06-.12-.55-1.32-.75-1.81-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.22.24-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.44-.59 1.64-1.16.2-.57.2-1.05.14-1.16-.06-.1-.22-.16-.47-.28Z"/></svg>
+          Conversar no WhatsApp
+        </a>
+        <a class="btn ghost" href="#areas">Ver áreas de atuação</a>
+      </div>
+      <p class="micro">Consultório próprio em Colíder/MT. Atendimento de segunda a sexta, das 08h às 19h.</p>
+      <div class="pills">
+        <span class="pill">CRO-MT 9050</span>
+        <span class="pill">Implantodontia</span>
+        <span class="pill">Consultório Próprio</span>
+        <span class="pill">Colíder/MT</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dor">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">O problema</span>
+      <h2>Quando o sorriso incomoda, tudo muda</h2>
+      <p>Dente que falta, prótese que não se adapta ou um tratamento que você adia há meses: o problema não é só estético, ele mexe com a sua segurança todos os dias.</p>
+    </div>
+    <div class="dor-grid">
+      <div class="dor-card">
+        <div class="n">01</div>
+        <h3>Dentes faltando</h3>
+        <p>Mastigar com dificuldade, evitar certos alimentos e esconder o sorriso nas fotos. Aos poucos, o sorriso deixa de ser seu.</p>
+      </div>
+      <div class="dor-card">
+        <div class="n">02</div>
+        <h3>Prótese que não se adapta</h3>
+        <p>Prótese solta, que machuca ou que não parece natural. Você já investiu e mesmo assim continua insatisfeito com o resultado.</p>
+      </div>
+      <div class="dor-card">
+        <div class="n">03</div>
+        <h3>O tratamento sempre adiado</h3>
+        <p>Medo, falta de tempo ou não saber por onde começar. O problema continua e o sorriso fica para depois.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="areas" id="areas">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Áreas de atuação</span>
+      <h2>Como o Dr. Leandro pode ajudar</h2>
+      <p>Atuação focada em implante e reabilitação oral, com um plano de tratamento pensado para o seu caso.</p>
+    </div>
+
+    <div class="area-row">
+      <div class="area-num">01</div>
+      <div>
+        <h3>Implantodontia</h3>
+        <p class="area-desc">Implantes dentários para repor dentes perdidos e devolver função, conforto e estética ao sorriso.</p>
+        <span class="area-tag">Área principal</span>
+      </div>
+      <ul class="area-list">
+        <li>Implantes dentários</li>
+        <li>Reposição de dentes perdidos</li>
+        <li>Prótese sobre implante</li>
+        <li>Função e estética do sorriso</li>
+      </ul>
+    </div>
+
+    <div class="area-row">
+      <div class="area-num">02</div>
+      <div>
+        <h3>Prótese</h3>
+        <p class="area-desc">Próteses fixas, overdenture e totais, com adaptação pensada para ficarem firmes, confortáveis e naturais.</p>
+      </div>
+      <ul class="area-list">
+        <li>Prótese fixa</li>
+        <li>Overdenture</li>
+        <li>Prótese total</li>
+        <li>Adaptação e conforto</li>
+      </ul>
+    </div>
+
+    <div class="area-row">
+      <div class="area-num">03</div>
+      <div>
+        <h3>Canal</h3>
+        <p class="area-desc">Tratamento de canal para aliviar a dor e preservar o dente, com cuidado em cada etapa.</p>
+      </div>
+      <ul class="area-list">
+        <li>Alívio da dor</li>
+        <li>Preservação do dente</li>
+        <li>Tratamento com avaliação completa</li>
+        <li>Recuperação da função</li>
+      </ul>
+    </div>
+
+    <div class="area-row">
+      <div class="area-num">04</div>
+      <div>
+        <h3>Extração</h3>
+        <p class="area-desc">Extração com avaliação prévia e orientações claras para uma recuperação tranquila.</p>
+      </div>
+      <ul class="area-list">
+        <li>Extração com cuidado</li>
+        <li>Avaliação antes do procedimento</li>
+        <li>Orientações pós procedimento</li>
+        <li>Recuperação acompanhada</li>
+      </ul>
+    </div>
+
+    <div class="area-row">
+      <div class="area-num">05</div>
+      <div>
+        <h3>Ortodontia</h3>
+        <p class="area-desc">Correção do alinhamento dos dentes em todas as idades, com acompanhamento próximo em cada fase.</p>
+      </div>
+      <ul class="area-list">
+        <li>Correção de dentes desalinhados</li>
+        <li>Ortodontia para adultos e adolescentes</li>
+        <li>Acompanhamento em cada fase</li>
+        <li>Sorriso alinhado e funcional</li>
+      </ul>
+    </div>
+
+    <div class="area-row">
+      <div class="area-num">06</div>
+      <div>
+        <h3>Harmonização</h3>
+        <p class="area-desc">Harmonização orofacial para valorizar o sorriso e o rosto, com avaliação e resultado natural.</p>
+      </div>
+      <ul class="area-list">
+        <li>Harmonização orofacial</li>
+        <li>Valorização do sorriso</li>
+        <li>Procedimentos com avaliação</li>
+        <li>Resultado natural</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sobre" id="sobre">
+  <div class="wrap sobre-grid">
+    <div class="sobre-photo">
+      <div class="arch"><img src="foto-leandro.svg" alt="Dr. Leandro Aparecido de Oliveira, cirurgião-dentista em Colíder/MT"></div>
+      <div class="float-card">
+        <div class="k">CRO-MT</div>
+        <div class="v">9050</div>
+      </div>
+    </div>
+    <div>
+      <span class="eyebrow">Sobre o dentista</span>
+      <h2>Dr. Leandro Aparecido de Oliveira</h2>
+      <p>Cirurgião-dentista em <strong>Colíder/MT</strong>, especialista em Implantodontia. Em fevereiro de 2026, inaugurou o seu consultório próprio na Av. Colonizador Roque Guedes, onde atende com hora marcada, de segunda a sexta, das 08h às 19h.</p>
+      <p>O trabalho é focado em devolver função e estética ao sorriso: implantes, próteses, canal, extração, ortodontia e harmonização, com um plano de tratamento pensado para cada caso.</p>
+      <ul class="cred">
+        <li>Cirurgião-dentista, CRO-MT 9050</li>
+        <li>Especialista em Implantodontia</li>
+        <li>Consultório próprio inaugurado em fev/2026</li>
+        <li>EPAO MT-2107</li>
+        <li>Atendimento de segunda a sexta, das 08h às 19h</li>
+      </ul>
+      <p class="motto">Implante <span>•</span> Função <span>•</span> Confiança</p>
+    </div>
+  </div>
+</section>
+
+<section class="dif">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Por que escolher</span>
+      <h2>Um tratamento pensado para você</h2>
+      <p>Implante e reabilitação oral são trabalhos de detalhe. Aqui, nada é genérico: cada plano nasce do seu caso, do seu sorriso e do seu tempo.</p>
+    </div>
+    <div class="dif-grid">
+      <div class="dif-card">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D9B98A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
+        <h3>Implante como especialidade</h3>
+        <p>A implantodontia é a área principal do consultório, com foco em devolver função e estética ao sorriso.</p>
+      </div>
+      <div class="dif-card">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D9B98A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg></div>
+        <h3>Consultório próprio em Colíder</h3>
+        <p>Um espaço novo, inaugurado em 2026, pensado para receber você com calma e atenção.</p>
+      </div>
+      <div class="dif-card">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D9B98A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h8M8 14h5"/></svg></div>
+        <h3>Plano de tratamento claro</h3>
+        <p>Você entende o que será feito, em quantas etapas e o que esperar de cada uma delas.</p>
+      </div>
+      <div class="dif-card">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D9B98A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg></div>
+        <h3>Atendimento com o próprio dentista</h3>
+        <p>Do primeiro contato ao fim do tratamento, quem cuida de você é o Dr. Leandro.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="como-funciona">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Como funciona</span>
+      <h2>Do primeiro contato ao novo sorriso</h2>
+      <p>Um caminho simples, sem burocracia, para você começar o seu tratamento.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="n">1</div>
+        <h3>Primeiro contato</h3>
+        <p>Você chama no WhatsApp e conta o que te incomoda no sorriso, no seu tempo e com as suas palavras.</p>
+      </div>
+      <div class="step">
+        <div class="n">2</div>
+        <h3>Avaliação</h3>
+        <p>Na consulta, o Dr. Leandro avalia o seu caso e explica as opções de tratamento para você.</p>
+      </div>
+      <div class="step">
+        <div class="n">3</div>
+        <h3>Plano de tratamento</h3>
+        <p>Vocês definem juntos o melhor caminho, com etapas e prazos claros antes de começar.</p>
+      </div>
+      <div class="step">
+        <div class="n">4</div>
+        <h3>Acompanhamento</h3>
+        <p>Você acompanha cada etapa do tratamento, com retorno em todas as fases até o resultado final.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contato" id="contato">
+  <div class="wrap contato-grid">
+    <div>
+      <span class="eyebrow">Contato</span>
+      <h2>Conte o que te incomoda no WhatsApp</h2>
+      <p>Preencha o formulário ou chame direto no WhatsApp. A mensagem já chega pronta, é só enviar.</p>
+      <ul class="info-list">
+        <li>
+          <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="#D9B98A"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.03a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.12.82.83-3.04-.2-.31a8.08 8.08 0 0 1-1.24-4.28c0-4.47 3.64-8.11 8.12-8.11 2.17 0 4.2.85 5.74 2.38a8.06 8.06 0 0 1 2.38 5.74c0 4.47-3.64 8.11-8.08 8.11Zm4.45-6.07c-.24-.12-1.44-.71-1.66-.79-.22-.08-.39-.12-.55.12-.16.25-.63.79-.77.96-.14.16-.29.18-.53.06-.25-.12-1.03-.38-1.96-1.21-.72-.65-1.21-1.44-1.36-1.68-.14-.25-.01-.38.11-.51.11-.11.24-.29.37-.43.12-.14.16-.25.24-.41.08-.17.04-.31-.02-.43-.06-.12-.55-1.32-.75-1.81-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.22.24-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.44-.59 1.64-1.16.2-.57.2-1.05.14-1.16-.06-.1-.22-.16-.47-.28Z"/></svg></span>
+          <span><span class="k">WhatsApp</span><br><span class="v"><a href="https://wa.me/5566997243876?text=Ol%C3%A1%2C%20Dr.%20Leandro!%20Vim%20pelo%20site%20e%20gostaria%20de%20conversar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener">+55 66 99724-3876</a></span></span>
+        </li>
+        <li>
+          <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D9B98A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <span><span class="k">Consultório</span><br><span class="v">Av. Colonizador Roque Guedes, 182, Colíder/MT</span></span>
+        </li>
+        <li>
+          <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D9B98A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="#D9B98A"/></svg></span>
+          <span><span class="k">Instagram</span><br><span class="v"><a href="https://www.instagram.com/drleandrooliveira85" target="_blank" rel="noopener">@drleandrooliveira85</a></span></span>
+        </li>
+        <li>
+          <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D9B98A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+          <span><span class="k">Atendimento</span><br><span class="v">Segunda a sexta, das 08h às 19h</span></span>
+        </li>
+      </ul>
+    </div>
+    <div class="form-card">
+      <h3>Envie sua mensagem</h3>
+      <p>Conte em poucas palavras o que te incomoda no sorriso. A mensagem abre pronta no WhatsApp.</p>
+      <form id="waForm">
+        <label for="fNome">Seu nome</label>
+        <input id="fNome" type="text" placeholder="Digite seu nome" required>
+        <label for="fAssunto">Assunto</label>
+        <select id="fAssunto">
+          <option>Implantodontia</option>
+          <option>Prótese</option>
+          <option>Canal</option>
+          <option>Extração</option>
+          <option>Ortodontia</option>
+          <option>Harmonização</option>
+          <option>Outro assunto</option>
+        </select>
+        <label for="fMsg">Sua mensagem</label>
+        <textarea id="fMsg" placeholder="Conte brevemente o seu caso"></textarea>
+        <button class="btn" type="submit">Enviar pelo WhatsApp</button>
+        <p class="form-note">Ao enviar, o WhatsApp abre com a mensagem pronta.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="cta-final">
+  <div class="wrap">
+    <span class="eyebrow">Próximo passo</span>
+    <h2>Seu novo sorriso começa com <em>uma conversa.</em></h2>
+    <p>Chame no WhatsApp, conte o que te incomoda e receba uma avaliação honesta do que pode ser feito.</p>
+    <a class="btn" href="https://wa.me/5566997243876?text=Ol%C3%A1%2C%20Dr.%20Leandro!%20Vim%20pelo%20site%20e%20gostaria%20de%20conversar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener">Conversar no WhatsApp</a>
+    <p class="micro">Consultório próprio em Colíder/MT. Atendimento de segunda a sexta, das 08h às 19h.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-in">
+      <div>
+        <span class="brand-name serif">Dr. Leandro Aparecido de Oliveira</span>
+        <p>Implantodontia em Colíder/MT. CRO-MT 9050. Consultório próprio na Av. Colonizador Roque Guedes, 182.</p>
+      </div>
+      <div class="foot-links">
+        <a href="#areas">Áreas de atuação</a>
+        <a href="#sobre">Sobre o dentista</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#contato">Contato</a>
+      </div>
+      <div class="foot-links">
+        <a href="https://wa.me/5566997243876" target="_blank" rel="noopener">WhatsApp: +55 66 99724-3876</a>
+        <a href="https://www.instagram.com/drleandrooliveira85" target="_blank" rel="noopener">Instagram: @drleandrooliveira85</a>
+      </div>
+    </div>
+    <div class="foot-base">© 2026 Dr. Leandro Aparecido de Oliveira · Implantodontia em Colíder/MT · CRO-MT 9050 · Implante • Função • Confiança</div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5566997243876?text=Ol%C3%A1%2C%20Dr.%20Leandro!%20Vim%20pelo%20site%20e%20gostaria%20de%20conversar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">
+  <svg width="32" height="32" viewBox="0 0 24 24" fill="#fff"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.03a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.12.82.83-3.04-.2-.31a8.08 8.08 0 0 1-1.24-4.28c0-4.47 3.64-8.11 8.12-8.11 2.17 0 4.2.85 5.74 2.38a8.06 8.06 0 0 1 2.38 5.74c0 4.47-3.64 8.11-8.08 8.11Zm4.45-6.07c-.24-.12-1.44-.71-1.66-.79-.22-.08-.39-.12-.55.12-.16.25-.63.79-.77.96-.14.16-.29.18-.53.06-.25-.12-1.03-.38-1.96-1.21-.72-.65-1.21-1.44-1.36-1.68-.14-.25-.01-.38.11-.51.11-.11.24-.29.37-.43.12-.14.16-.25.24-.41.08-.17.04-.31-.02-.43-.06-.12-.55-1.32-.75-1.81-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.22.24-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.44-.59 1.64-1.16.2-.57.2-1.05.14-1.16-.06-.1-.22-.16-.47-.28Z"/></svg>
+</a>
+
+<script>
+document.getElementById('waForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  var nome = document.getElementById('fNome').value.trim();
+  var assunto = document.getElementById('fAssunto').value;
+  var msg = document.getElementById('fMsg').value.trim();
+  var texto = 'Olá, Dr. Leandro! Meu nome é ' + nome + '. Assunto: ' + assunto + '.';
+  if (msg) { texto += ' ' + msg; }
+  window.open('https://wa.me/5566997243876?text=' + encodeURIComponent(texto), '_blank');
+});
+</script>
+</body>
+</html>
